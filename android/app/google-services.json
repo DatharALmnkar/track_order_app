@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410942280744",
+    "project_id": "track-order-app-9ba56",
+    "storage_bucket": "track-order-app-9ba56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410942280744:android:4c4ae74716e288ee84111d",
+        "android_client_info": {
+          "package_name": "com.example.track_order_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZkjW79jkMJTLB3HjtKreVKaq5K35YXHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
